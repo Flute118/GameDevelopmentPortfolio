@@ -1,2 +1,17 @@
-# GameDevelopmentPortfolio
-A collection of game development projects and source code using Unity and C#.
+# Source Code
+
+本リポジトリでは、これまでに制作したゲーム作品のソースコードを公開しています。
+
+## Repository Structure
+
+- `カナデビアリーグ/`：担当箇所のスクリプト
+- `かわるがわるかえる/`：担当箇所のスクリプト
+- `Go Straight/`：Unityプロジェクト
+
+## Notes
+
+### カナデビアリーグ
+企業の社内イベント向けに制作したチーム開発作品です。機密情報および共同開発者の成果物を含むため、プロジェクト全体ではなく、担当箇所のスクリプトのみ掲載しています。
+
+### かわるがわるかえる
+チーム開発作品のため、担当箇所のスクリプトのみ掲載しています。
