@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b49298c9d025046228a03f9b84dd5f16, type: 3}
+  m_Name: StageList
+  m_EditorClassIdentifier: 
+  stages:
+  - {fileID: 11400000, guid: d46b1fbd8ffce4263b128facac4a8856, type: 2}
+  - {fileID: 11400000, guid: 17522b36255ab426caa767437d6375b2, type: 2}
+  - {fileID: 11400000, guid: 937b049e4dc294a84ad0417dc6b303f6, type: 2}
+  - {fileID: 11400000, guid: aed23c65e52c240489d5099f347db065, type: 2}
+  - {fileID: 11400000, guid: 097ae0234a45c4c44b8e539d59a63575, type: 2}
+  - {fileID: 11400000, guid: 40db6fe6307e645aba594d73ce803cd4, type: 2}
+  - {fileID: 11400000, guid: 83770f295c76747f9bdf9016ab1a90d1, type: 2}
+  - {fileID: 11400000, guid: 326e5e4b5aae24bb39e6ff0e8b2f34f2, type: 2}
+  - {fileID: 11400000, guid: 79bd066c5144d4e5b873a383dc0feb56, type: 2}
+  - {fileID: 11400000, guid: 97718b3971ff34500bc3cb1c5977ca42, type: 2}
