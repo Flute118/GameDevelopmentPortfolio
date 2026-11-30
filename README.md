@@ -4,9 +4,9 @@
 
 ## Repository Structure
 
-- `カナデビアリーグ/Scripts/`：担当箇所のスクリプト
-- `かわるがわるかえる/Scripts/`：担当箇所のスクリプト
-- `Go Straight/`：Unityプロジェクト
+- `Games/カナデビアリーグ/Scripts/`：担当箇所のスクリプト
+- `Games/かわるがわるかえる/Scripts/`：担当箇所のスクリプト
+- `Games/Go Straight/`：Unityプロジェクト
 
 ## Notes
 
